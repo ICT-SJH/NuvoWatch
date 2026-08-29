@@ -1,0 +1,26 @@
+# Android Studio & Gradle
+.gradle/
+build/
+app/build/
+*.iml
+.idea/
+local.properties
+captures/
+.externalNativeBuild/
+.cxx/
+*.apk
+
+# Keil MDK-ARM
+Objects/
+Listings/
+*.bak
+*.dep
+*.uvopt
+*.uvoptx
+*.uvguix.*
+*.crf
+*.d
+*.o
+*.axf
+*.build_log.htm
+*.htm
